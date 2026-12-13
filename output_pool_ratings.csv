@@ -1,0 +1,283 @@
+name,country,role,source,tags,value,mi_value,mi_sd,ci80_lo,ci80_hi,risk_tier,raa_home,raa_away,split_tag,bat_balls,bowl_balls,base_cr,price_cr,rival_demand,contested_price_cr
+Matheesha Pathirana,Sri Lanka,pacer,IPL,death;express;pace,2.69,3.7,3.2,-0.4,7.8,Positive / Moderate Var,1.41,4.14,14-Game Core,0,749,2.0,18.0,2,20.88
+Trent Boult,New Zealand,pacer,IPL,finisher;leftarm;newball;pace;risk,1.86,2.43,2.65,-0.97,5.83,Positive / Moderate Var,4.69,-0.19,Wankhede Specialist,37,1032,2.0,12.5,2,14.5
+Vignesh Puthur,India,spinner,IPL+SMAT,leftarm;spin;wrist,0.57,2.1,3.18,-1.98,6.18,High-Ceiling Sleeper,,2.96,Away Only (>0),0,85,0.3,0.64,4,0.84
+Mohammed Azharuddeen,India,keeper,SMAT,opener;wk,1.9,1.9,4.32,-3.64,7.44,Positive / Moderate Var,,,Unrated,263,0,0.3,1.44,1,1.56
+Jake Fraser-McGurk,Australia,,IPL,opener,1.46,1.46,1.79,-0.83,3.75,High-Ceiling Sleeper,,1.93,Away Only (>0),193,0,2.0,9.0,0,9.0
+Kodimela Himateja,India,,SMAT,,1.23,1.23,5.16,-5.38,7.84,High-Ceiling Sleeper,,,Unrated,198,25,0.3,1.04,0,1.04
+Ankit Kumar,India,,SMAT,,1.2,1.2,4.02,-3.95,6.35,Positive / Moderate Var,,,Unrated,263,0,0.3,1.02,0,1.02
+Vikalp Tiwari,India,allrounder,SMAT,ar,1.05,1.05,3.49,-3.42,5.52,High-Ceiling Sleeper,,,Unrated,124,25,0.3,0.93,4,1.23
+Ashwin Hebbar,India,,SMAT,,1.01,1.01,2.82,-2.6,4.62,Positive / Moderate Var,,,Unrated,253,0,0.3,0.91,0,0.91
+Sayan Ghosh,India,,SMAT,,0.63,0.98,5.12,-5.58,7.54,High-Ceiling Sleeper,,,Unrated,8,210,0.3,0.68,0,0.68
+Atharva Taide,India,,IPL+SMAT,lefty;opener,0.97,0.97,3.1,-3.0,4.94,Positive / Moderate Var,,0.15,Away Only (>0),633,1,0.3,0.88,0,0.88
+Vidwath Kaverappa,India,pacer,IPL+SMAT,pace,0.58,0.9,5.02,-5.53,7.33,High-Ceiling Sleeper,,1.15,Away Only (>0),2,149,0.3,0.65,2,0.75
+Ravi Singh,India,keeper,IPL+SMAT,,0.89,0.89,3.24,-3.26,5.04,High-Ceiling Sleeper,,,Unrated,160,0,0.3,0.83,1,0.9
+Bailapudi Yeswanth,India,,SMAT,,0.53,0.88,4.96,-5.48,7.24,Positive / Moderate Var,,,Unrated,3,273,0.3,0.62,0,0.62
+Karan Lal,India,allrounder,SMAT,,0.7,0.8,5.26,-5.94,7.54,High-Ceiling Sleeper,,,Unrated,176,72,0.3,0.72,4,0.95
+Salman Nizar,India,,SMAT,finisher;middle,0.76,0.76,3.56,-3.8,5.32,High-Ceiling Sleeper,,,Unrated,229,0,0.3,0.76,0,0.76
+Yash Kadam,India,allrounder,SMAT,ar,0.44,0.7,5.84,-6.78,8.18,Positive / Moderate Var,,,Unrated,120,183,0.3,0.56,4,0.74
+Aryaman Singh,India,allrounder,SMAT,,0.35,0.63,5.02,-5.8,7.06,High-Ceiling Sleeper,,,Unrated,25,155,0.3,0.51,4,0.67
+Rohan Kunnummal,India,,SMAT,opener,0.62,0.62,3.28,-3.58,4.82,High-Ceiling Sleeper,,,Unrated,208,0,0.3,0.67,0,0.67
+Michael Bracewell,New Zealand,allrounder,IPL,ar;captain;finger;finisher;middle;spin,0.4,0.56,3.25,-3.61,4.73,High-Ceiling Sleeper,,0.72,Away Only (>0),47,66,2.0,2.24,4,2.96
+Kuldeep Sen,India,pacer,IPL+SMAT,express;pace,-0.07,0.56,4.09,-4.68,5.8,High-Ceiling Sleeper,,3.21,Away Only (>0),1,164,0.75,0.75,2,0.87
+Nachiket Bhute,India,allrounder,SMAT,,0.2,0.54,5.23,-6.16,7.24,High-Ceiling Sleeper,,,Unrated,48,190,0.3,0.42,4,0.55
+Badal Rawat,India,,SMAT,,0.21,0.44,5.22,-6.25,7.13,High-Ceiling Sleeper,,,Unrated,4,162,0.3,0.43,0,0.43
+M Nidheesh,India,,SMAT,,0.22,0.44,5.0,-5.97,6.85,Positive / Moderate Var,,,Unrated,23,235,0.3,0.43,0,0.43
+Sairaj Patil,India,allrounder,SMAT,,0.32,0.42,4.51,-5.36,6.2,High-Ceiling Sleeper,,,Unrated,85,127,0.3,0.49,4,0.65
+Atharva Ankolekar,India,allrounder,SMAT,ar;leftarm;spin,0.08,0.39,4.5,-5.38,6.16,Positive / Moderate Var,,,Unrated,28,252,0.3,0.35,4,0.46
+Pugazhendi Akash,India,allrounder,SMAT,,0.31,0.35,3.7,-4.39,5.09,High-Ceiling Sleeper,,,Unrated,68,66,0.3,0.49,4,0.65
+Vihaan Malhotra,India,,SMAT,top,0.35,0.35,3.66,-4.34,5.04,High-Ceiling Sleeper,,,Unrated,157,12,0.3,0.51,0,0.51
+Chiragvir Dhindsa,India,allrounder,SMAT,,0.36,0.34,4.77,-5.77,6.45,High-Ceiling Sleeper,,,Unrated,35,146,0.3,0.52,4,0.69
+Vivek Shelar,India,,SMAT,,0.2,0.33,5.57,-6.81,7.47,High-Ceiling Sleeper,,,Unrated,1,119,0.3,0.42,0,0.42
+Pukhraj Mann,India,,SMAT,middle,0.32,0.32,3.02,-3.55,4.19,High-Ceiling Sleeper,,,Unrated,145,0,0.3,0.49,0,0.49
+Pathum Nissanka,Sri Lanka,,IPL,opener,0.3,0.3,2.37,-2.74,3.34,High-Ceiling Sleeper,,0.36,Away Only (>0),175,0,0.75,4.0,0,4.0
+M Hemanth Reddy,India,allrounder,SMAT,ar,0.29,0.29,2.53,-2.95,3.53,High-Ceiling Sleeper,,,Unrated,174,6,0.3,0.47,4,0.62
+Shahrukh Khan,India,,IPL+SMAT,finisher,0.2,0.28,2.94,-3.49,4.05,Positive / Moderate Var,,1.0,Away Only (>0),414,80,0.3,0.42,0,0.42
+Emanjot Singh Chahal,India,allrounder,SMAT,,0.1,0.28,5.03,-6.17,6.73,High-Ceiling Sleeper,,,Unrated,4,83,0.3,0.36,4,0.48
+Yash Dalal,India,keeper,SMAT,,0.28,0.28,4.82,-5.9,6.46,High-Ceiling Sleeper,,,Unrated,220,0,0.3,0.47,1,0.51
+Harsh Raj,India,,SMAT,,0.17,0.27,5.19,-6.38,6.92,High-Ceiling Sleeper,,,Unrated,8,110,0.3,0.4,0,0.4
+Abhilash Shetty,India,pacer,SMAT,leftarm;pace,0.1,0.26,4.76,-5.84,6.36,High-Ceiling Sleeper,,,Unrated,7,100,0.3,0.36,2,0.42
+Uday Saharan,India,,SMAT,top,0.26,0.26,2.25,-2.62,3.14,High-Ceiling Sleeper,,,Unrated,135,0,0.3,0.46,0,0.46
+Manvanth Kumar,India,allrounder,SMAT,ar;pace,0.15,0.26,4.72,-5.79,6.31,High-Ceiling Sleeper,,,Unrated,64,130,0.3,0.39,2,0.45
+SDNV Prasad,India,keeper,SMAT,,0.24,0.24,2.31,-2.72,3.2,High-Ceiling Sleeper,,,Unrated,156,0,0.3,0.44,1,0.48
+Bipin Saurabh,India,keeper,SMAT,,0.21,0.21,3.37,-4.11,4.53,High-Ceiling Sleeper,,,Unrated,158,0,0.3,0.43,1,0.46
+Aryan Juyal,India,keeper,SMAT,,0.18,0.18,2.63,-3.19,3.55,High-Ceiling Sleeper,,,Unrated,158,0,0.3,0.41,1,0.44
+Yash Dhull,India,,IPL+SMAT,top,0.18,0.18,3.16,-3.87,4.23,Positive / Moderate Var,,,Unrated,542,0,0.3,0.41,0,0.41
+Maxwell Swaminathan,India,allrounder,SMAT,,0.12,0.16,4.42,-5.5,5.82,High-Ceiling Sleeper,,,Unrated,21,134,0.3,0.37,4,0.49
+Anmolpreet Singh,India,,IPL+SMAT,top,0.14,0.14,2.89,-3.56,3.84,Positive / Moderate Var,,-1.69,Away Only (<=0),577,0,0.3,0.38,0,0.38
+Daryl Mitchell,New Zealand,,IPL,death;middle;top,0.13,0.13,2.37,-2.91,3.17,Positive / Moderate Var,,-2.65,Away Only (<=0),223,38,2.0,2.08,0,2.08
+Rakshan Readdi,India,,SMAT,,0.05,0.13,4.96,-6.23,6.49,High-Ceiling Sleeper,,,Unrated,14,222,0.3,0.33,0,0.33
+Harvansh Pangalia,India,keeper,SMAT,,0.13,0.13,3.06,-3.79,4.05,High-Ceiling Sleeper,,,Unrated,127,0,0.3,0.38,1,0.41
+Raj Limbani,India,pacer,SMAT,newball;pace,0.07,0.1,4.62,-5.82,6.02,Positive / Moderate Var,,,Unrated,16,240,0.3,0.34,2,0.39
+Shivam Shukla,India,spinner,SMAT,spin;wrist,0.07,0.09,4.56,-5.75,5.93,High-Ceiling Sleeper,,,Unrated,22,207,0.3,0.34,4,0.45
+Balasubramaniam Sachin,India,,SMAT,,0.09,0.09,4.41,-5.56,5.74,High-Ceiling Sleeper,,,Unrated,197,0,0.3,0.35,0,0.35
+Rohit Kumar,India,allrounder,SMAT,,0.03,0.07,4.94,-6.26,6.4,High-Ceiling Sleeper,,,Unrated,5,152,0.3,0.32,4,0.42
+Sukhdeep Singh Bajwa,India,allrounder,SMAT,ar,-0.03,0.07,4.96,-6.29,6.43,Positive / Moderate Var,,,Unrated,25,233,0.3,0.3,4,0.4
+Shubham Khajuria,India,,SMAT,,0.06,0.06,3.31,-4.18,4.3,High-Ceiling Sleeper,,,Unrated,227,0,0.3,0.34,0,0.34
+Shikhar Mohan,India,,SMAT,,0.06,0.06,2.91,-3.67,3.79,High-Ceiling Sleeper,,,Unrated,120,0,0.3,0.34,0,0.34
+Himmat Singh,India,,IPL+SMAT,middle,0.04,0.04,1.62,-2.04,2.12,Positive / Moderate Var,1.35,-0.81,Wankhede Specialist,257,0,0.3,0.32,0,0.32
+Swapnil Singh,India,allrounder,IPL+SMAT,ar;leftarm;spin,0.42,0.03,3.35,-4.26,4.32,Positive / Moderate Var,,-0.1,Away Only (<=0),57,196,0.3,0.55,4,0.73
+Arjun Azad,India,allrounder,SMAT,,0.03,0.03,2.72,-3.46,3.52,High-Ceiling Sleeper,,,Unrated,111,0,0.3,0.32,4,0.42
+Deepak Chahar,India,pacer,IPL+SMAT,newball;pace,-0.3,0.02,2.61,-3.32,3.36,Positive / Moderate Var,-4.72,5.0,Away/Grip Specialist,65,954,2.0,9.25,2,10.73
+Shai Hope,West Indies,keeper,IPL,opener;top;wk,0.01,0.01,2.15,-2.75,2.77,High-Ceiling Sleeper,,0.01,Away Only (>0),122,0,2.0,2.01,1,2.17
+Karthik B Nair,India,,SMAT,,-0.07,-0.02,5.07,-6.52,6.48,Low-Floor / Negative,,,Unrated,24,244,0.3,0.3,0,0.3
+R Rajkumar,India,allrounder,SMAT,,-0.15,-0.05,4.89,-6.32,6.22,Low-Floor / Negative,,,Unrated,66,75,0.3,0.3,4,0.4
+Mahipal Lomror,India,,IPL+SMAT,finisher;lefty;middle,-0.05,-0.05,1.73,-2.27,2.17,Low-Floor / Negative,,0.08,Away Only (>0),423,43,0.4,0.4,0,0.4
+Jaydev Unadkat,India,pacer,IPL+SMAT,death;leftarm;newball;pace,0.12,-0.05,2.98,-3.87,3.77,Low-Floor / Negative,,-0.54,Away Only (<=0),95,842,1.0,1.07,2,1.24
+Kunal Chandela,India,keeper,SMAT,,-0.05,-0.05,2.58,-3.36,3.26,Low-Floor / Negative,,,Unrated,151,6,0.3,0.3,1,0.32
+Harvik Desai,India,keeper,SMAT,opener;wk,-0.06,-0.06,2.63,-3.43,3.31,Low-Floor / Negative,,,Unrated,212,0,0.3,0.3,1,0.32
+Atit Sheth,India,allrounder,SMAT,ar;newball,-0.15,-0.06,4.68,-6.06,5.94,Low-Floor / Negative,,,Unrated,71,442,0.3,0.3,4,0.4
+Tripuresh Singh,India,allrounder,SMAT,,-0.06,-0.07,3.99,-5.18,5.04,Low-Floor / Negative,,,Unrated,20,156,0.3,0.3,4,0.4
+Shivam Mavi,India,pacer,SMAT,pace,-0.08,-0.11,4.75,-6.2,5.98,Low-Floor / Negative,,,Unrated,16,96,0.75,0.75,2,0.87
+Karun Nair,India,,IPL+SMAT,middle;top,-0.11,-0.11,2.09,-2.79,2.57,Low-Floor / Negative,,-0.35,Away Only (<=0),281,27,0.75,0.75,0,0.75
+Kartik Chadha,India,,SMAT,,-0.21,-0.13,5.42,-7.08,6.82,Low-Floor / Negative,,,Unrated,0,66,0.3,0.3,0,0.3
+Yuvraj Chaudhary,India,allrounder,SMAT,,-0.14,-0.14,3.51,-4.64,4.36,Low-Floor / Negative,,,Unrated,101,50,0.3,0.3,4,0.4
+Hardik Tamore,India,keeper,SMAT,,-0.15,-0.15,2.71,-3.62,3.32,Low-Floor / Negative,,,Unrated,128,0,0.3,0.3,1,0.32
+Praveen Dubey,India,allrounder,IPL+SMAT,ar;spin;wrist,-0.32,-0.17,3.96,-5.25,4.91,Low-Floor / Negative,,1.2,Away Only (>0),88,75,0.3,0.3,4,0.4
+Maheesh Theekshana,Sri Lanka,spinner,IPL,finger;finisher;mystery;newball;spin,-0.21,-0.21,3.32,-4.46,4.04,Low-Floor / Negative,,-2.57,Away Only (<=0),27,690,1.0,4.4,4,5.81
+Divyansh Joshi,India,allrounder,SMAT,,-0.21,-0.21,2.2,-3.03,2.61,Low-Floor / Negative,,,Unrated,87,15,0.3,0.3,4,0.4
+Pratyush Kumar,India,,SMAT,,-0.18,-0.22,5.19,-6.87,6.43,Low-Floor / Negative,,,Unrated,1,63,0.3,0.3,0,0.3
+Shubhang Hegde,India,allrounder,SMAT,,-0.15,-0.23,5.13,-6.8,6.34,Low-Floor / Negative,,,Unrated,1,60,0.3,0.3,4,0.4
+Rajandeep Singh,India,allrounder,SMAT,,-0.15,-0.24,3.89,-5.23,4.75,Low-Floor / Negative,,,Unrated,38,63,0.3,0.3,4,0.4
+Aarya Desai,India,,SMAT,,-0.28,-0.28,2.73,-3.78,3.22,Low-Floor / Negative,,,Unrated,141,6,0.3,0.3,0,0.3
+Sanvir Singh,India,allrounder,IPL+SMAT,ar;pace,-0.3,-0.34,3.43,-4.74,4.06,Low-Floor / Negative,,,Unrated,158,87,0.3,0.3,2,0.35
+Mohammad Nabi,Afghanistan,allrounder,IPL,ar;finger;finisher;spin,-0.3,-0.36,2.84,-4.0,3.28,Low-Floor / Negative,-0.07,-1.67,Depth/Negative,31,74,1.0,1.0,4,1.32
+Kunal Singh Rathore,India,keeper,IPL+SMAT,middle;wk,-0.43,-0.43,1.91,-2.88,2.02,Low-Floor / Negative,,,Unrated,149,0,0.3,0.3,1,0.32
+Ajay Mandal,India,,SMAT,middle,-0.43,-0.46,5.23,-7.16,6.24,Low-Floor / Negative,,,Unrated,161,194,0.3,0.3,0,0.3
+Ishant Sharma,India,pacer,IPL+SMAT,newball;pace,-0.42,-0.46,2.86,-4.13,3.21,Low-Floor / Negative,,0.33,Away Only (>0),12,701,0.5,0.5,2,0.58
+Samant Jakhar,India,allrounder,SMAT,,-0.52,-0.49,4.9,-6.77,5.79,Low-Floor / Negative,,,Unrated,67,93,0.3,0.3,4,0.4
+Tejasvi Dahiya,India,keeper,IPL+SMAT,middle;wk,-0.55,-0.55,2.35,-3.56,2.46,Low-Floor / Negative,,,Unrated,184,0,0.3,3.0,1,3.24
+Kuldip Yadav,India,pacer,IPL+SMAT,leftarm;pace,-0.43,-0.59,5.04,-7.05,5.87,Low-Floor / Negative,,-1.08,Away Only (<=0),21,209,0.3,0.3,2,0.35
+Kumar Kartikeya,India,spinner,IPL+SMAT,leftarm;spin,-0.55,-0.78,3.5,-5.27,3.71,Low-Floor / Negative,-0.35,-1.8,Depth/Negative,26,548,0.3,0.3,4,0.4
+Rachin Ravindra,New Zealand,allrounder,IPL,ar;finger;lefty;opener;spin,-0.8,-0.8,1.9,-3.24,1.64,Low-Floor / Negative,-2.87,0.17,Away/Grip Specialist,287,12,2.0,4.0,4,5.28
+Tanush Kotian,India,allrounder,IPL+SMAT,ar;finger;spin,-1.05,-0.85,5.5,-7.9,6.2,Low-Floor / Negative,,-4.01,Away Only (<=0),66,210,0.3,0.3,4,0.4
+Sahil Parakh,India,,IPL+SMAT,lefty;opener,-0.98,-0.98,2.17,-3.76,1.8,Low-Floor / Negative,,-1.92,Away Only (<=0),158,0,0.3,0.3,0,0.3
+Abishek Porel,India,keeper,IPL+SMAT,lefty;opener;wk,-0.99,-0.99,1.5,-2.91,0.93,Low-Floor / Negative,-3.1,-0.86,Depth/Negative,724,0,0.4,0.4,1,0.43
+Manan Vohra,India,,IPL+SMAT,,-1.02,-1.02,2.76,-4.56,2.52,Low-Floor / Negative,,,Unrated,150,0,0.3,0.3,0,0.3
+Nehal Wadhera,India,allrounder,IPL+SMAT,ar;lefty;middle,-1.14,-1.14,1.33,-2.84,0.56,Low-Floor / Negative,-1.49,-1.13,Depth/Negative,697,49,0.3,0.3,4,0.4
+KM Asif,India,pacer,IPL+SMAT,newball;pace,-0.97,-1.16,4.43,-6.84,4.52,Low-Floor / Negative,,-1.61,Away Only (<=0),2,356,0.3,0.3,2,0.35
+Aman Khan,India,allrounder,IPL+SMAT,ar;finisher;pace,-1.1,-1.17,4.3,-6.68,4.34,Low-Floor / Negative,,-1.95,Away Only (<=0),282,198,0.3,0.3,2,0.35
+Gerald Coetzee,South Africa,pacer,IPL,death;express;finisher;newball;pace,-0.97,-1.18,3.58,-5.77,3.41,Low-Floor / Negative,2.03,-4.55,Wankhede Specialist,33,292,2.0,2.0,2,2.32
+Shimron Hetmyer,West Indies,,IPL,finisher;lefty;middle,-1.21,-1.21,1.22,-2.77,0.35,Low-Floor / Negative,,-1.29,Away Only (<=0),499,0,2.0,2.0,0,2.0
+Chetan Sakariya,India,pacer,IPL+SMAT,leftarm;pace,-1.25,-1.22,4.96,-7.58,5.14,Low-Floor / Negative,,-4.1,Away Only (<=0),33,288,0.3,0.3,2,0.35
+Wanindu Hasaranga,Sri Lanka,allrounder,IPL,ar;finisher;risk;spin;wrist,-0.42,-1.35,3.54,-5.89,3.19,Low-Floor / Negative,-3.6,-2.54,Depth/Negative,43,426,2.0,2.0,4,2.64
+Hrithik Shokeen,India,allrounder,IPL+SMAT,ar;finger;spin,-0.9,-1.41,3.13,-5.42,2.6,Low-Floor / Negative,-0.62,-2.36,Depth/Negative,17,138,0.3,0.3,4,0.4
+Richard Gleeson,England,pacer,IPL,death;newball;pace,-0.78,-1.51,5.57,-8.65,5.63,Low-Floor / Negative,,-2.46,Away Only (<=0),2,73,1.5,1.5,2,1.74
+Danish Malewar,India,,IPL+SMAT,top,-1.71,-1.71,1.9,-4.15,0.73,Low-Floor / Negative,,,Unrated,113,0,0.3,0.3,0,0.3
+Riley Meredith,Australia,pacer,IPL,death;express;newball;pace,-1.18,-1.73,5.46,-8.73,5.27,Low-Floor / Negative,-4.14,0.67,Away/Grip Specialist,2,126,1.5,1.5,2,1.74
+Umesh Yadav,India,pacer,IPL+SMAT,newball;pace,-1.5,-1.75,3.37,-6.07,2.57,Low-Floor / Negative,,-2.55,Away Only (<=0),39,506,1.0,1.0,2,1.16
+Prashant Veer,India,allrounder,IPL+SMAT,ar;finger;lefty;spin,-1.08,-1.78,4.12,-7.06,3.5,Low-Floor / Negative,,0.32,Away Only (>0),136,153,0.3,14.2,4,18.74
+Rahul Tripathi,India,keeper,IPL+SMAT,middle;top,-1.91,-1.91,1.92,-4.37,0.55,Low-Floor / Negative,,-2.56,Away Only (<=0),448,7,0.75,0.75,1,0.81
+Nitish Rana,India,,IPL+SMAT,captain;lefty;middle,-1.54,-2.37,2.92,-6.11,1.37,Low-Floor / Negative,,-3.33,Away Only (<=0),1026,268,0.5,4.2,0,4.2
+Will O'Rourke,New Zealand,pacer,IPL,express;newball;pace,-1.72,-2.44,4.91,-8.73,3.85,Low-Floor / Negative,,-3.88,Away Only (<=0),0,64,2.0,2.0,2,2.32
+Tushar Deshpande,India,pacer,IPL+SMAT,death;newball;pace,-1.72,-2.46,2.45,-5.6,0.68,Low-Floor / Negative,2.21,-3.73,Wankhede Specialist,41,1451,1.0,6.5,2,7.54
+Allah Mohammad Ghazanfar,Afghanistan,spinner,IPL,finger;newball;spin,-0.6,-2.55,3.89,-7.54,2.44,Low-Floor / Negative,-6.07,2.38,Away/Grip Specialist,3,237,1.5,4.8,4,6.34
+Yudhvir Singh,India,allrounder,IPL+SMAT,ar;newball;pace,-1.55,-2.76,3.58,-7.35,1.83,Low-Floor / Negative,,-3.63,Away Only (<=0),44,315,0.3,0.3,2,0.35
+Abhinav Manohar,India,,IPL+SMAT,finisher,-3.01,-3.01,1.91,-5.46,-0.56,Low-Floor / Negative,,-4.0,Away Only (<=0),271,3,0.3,0.3,0,0.3
+Spencer Johnson,Australia,pacer,IPL,express;leftarm;newball;pace,-2.67,-3.05,3.71,-7.8,1.7,Low-Floor / Negative,,-4.76,Away Only (<=0),12,243,2.0,2.0,2,2.32
+Deepak Hooda,India,allrounder,IPL+SMAT,ar;middle;spin,-2.83,-3.18,2.68,-6.61,0.25,Low-Floor / Negative,,-4.62,Away Only (<=0),275,82,0.75,0.75,4,0.99
+Umran Malik,India,pacer,IPL+SMAT,express;pace,-2.23,-3.33,3.94,-8.38,1.72,Low-Floor / Negative,,-2.61,Away Only (<=0),8,255,0.75,0.75,2,0.87
+Kwena Maphaka,South Africa,pacer,IPL,express;leftarm;newball;pace,-2.14,-3.43,4.07,-8.65,1.79,Low-Floor / Negative,,-5.86,Away Only (<=0),2,71,0.75,0.75,2,0.87
+Reece Topley,England,pacer,IPL,leftarm;newball;pace,-2.59,-3.51,4.51,-9.29,2.27,Low-Floor / Negative,,-4.48,Away Only (<=0),6,125,0.75,0.75,2,0.87
+Simarjeet Singh,India,pacer,IPL+SMAT,pace,-2.73,-3.99,3.52,-8.5,0.52,Low-Floor / Negative,,-6.15,Away Only (<=0),12,255,0.3,0.3,2,0.35
+Lalit Yadav,India,spinner,IPL+SMAT,ar;spin,-3.5,-4.37,4.33,-9.92,1.18,Low-Floor / Negative,,-6.08,Away Only (<=0),254,299,0.3,0.3,4,0.4
+Avesh Khan,India,pacer,IPL+SMAT,death;newball;pace,-2.79,-4.49,2.4,-7.57,-1.41,Low-Floor / Negative,-9.4,-3.84,Depth/Negative,31,1247,2.0,9.75,2,11.31
+Dushmantha Chameera,Sri Lanka,pacer,IPL,death;express;newball;pace,-3.23,-4.8,3.64,-9.47,-0.13,Low-Floor / Negative,-7.72,-4.03,Depth/Negative,17,142,1.0,1.0,2,1.16
+Mayank Markande,India,spinner,IPL+SMAT,spin;wrist,-3.9,-4.92,3.14,-8.94,-0.9,Low-Floor / Negative,,-1.43,Away Only (<=0),19,646,0.3,0.3,4,0.4
+Krish Bhagat,India,allrounder,IPL+SMAT,ar;pace,-6.04,-6.74,4.82,-12.92,-0.56,Low-Floor / Negative,,-0.05,Away Only (<=0),66,160,0.3,0.3,2,0.35
+Fazalhaq Farooqi,Afghanistan,pacer,IPL,leftarm;newball;pace,-4.94,-6.99,4.2,-12.37,-1.61,Low-Floor / Negative,,-9.74,Away Only (<=0),7,190,2.0,2.0,2,2.32
+Akash Deep,India,pacer,IPL+SMAT,newball;pace,-4.9,-7.12,3.97,-12.21,-2.03,Low-Floor / Negative,,-8.45,Away Only (<=0),15,207,1.0,8.0,2,9.28
+Anrich Nortje,South Africa,pacer,IPL,death;express;pace;risk,-4.55,-7.12,3.95,-12.18,-2.06,Low-Floor / Negative,-4.35,-9.11,Depth/Negative,38,463,2.0,2.0,2,2.32
+Bevon Jacobs,New Zealand,,Unrated,finisher;middle,,,,,,Unrated,,,Unrated,0,0,2.0,2.0,0,2.0
+Sineth Jayawardena,Sri Lanka,,Unrated,top,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,0,0.75
+Ben Stokes,England,allrounder,Unrated,ar;captain;middle;pace;risk;star,,,,,,Unrated,,,Unrated,14,6,2.0,2.0,2,2.32
+Dian Forrester,South Africa,allrounder,Unrated,ar;death;finisher;pace,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,2,0.87
+Duan Jansen,South Africa,allrounder,Unrated,ar;newball;pace,,,,,,Unrated,-3.01,,Wankhede Only (<=0),0,28,1.0,1.0,2,1.16
+Nathan Smith,New Zealand,allrounder,Unrated,ar;death;finisher;newball;pace,,,,,,Unrated,,,Unrated,0,0,1.0,1.0,2,1.16
+Shamar Springer,West Indies,allrounder,Unrated,ar;death;finisher;pace,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,2,0.87
+Connor Esterhuizen,South Africa,keeper,Unrated,middle;wk,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,1,0.81
+Kusal Mendis,Sri Lanka,keeper,Unrated,opener;wk,,,,,,Unrated,,,Unrated,10,0,1.0,1.0,1,1.08
+Arab Gul,Afghanistan,spinner,Unrated,spin,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,4,0.99
+Mujeeb Ur Rahman,Afghanistan,spinner,Unrated,finger;mystery;spin,,,,,,Unrated,,,Unrated,0,13,2.0,2.0,4,2.64
+Khilan Patel,India,allrounder,Unrated,ar;spin,,,,,,Unrated,,,Unrated,49,6,0.3,0.3,4,0.4
+Siddharth Joon,India,keeper,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,1,0.32
+Mohammed Izhar,India,pacer,Unrated,pace,,,,,,Unrated,,,Unrated,2,43,0.3,0.3,2,0.35
+Money Grewal,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Naman Tiwari,India,pacer,Unrated,leftarm;pace,,,,,,Unrated,,,Unrated,0,0,0.3,1.0,2,1.16
+Onkar Tarmale,India,pacer,Unrated,pace,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,2,0.35
+Satyanarayana Raju,India,pacer,Unrated,pace,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,2,0.35
+Gurdeep Singh Sodhi,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Satvik Deswal,India,spinner,Unrated,spin,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Dan Lawrence,England,allrounder,Unrated,middle,,,,,,Unrated,,,Unrated,0,0,2.0,2.0,4,2.64
+James Coles,England,allrounder,Unrated,ar;finger;spin,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,4,0.99
+Keemo Paul,West Indies,allrounder,Unrated,ar;finisher;pace,,,,,,Unrated,,,Unrated,0,0,1.5,1.5,2,1.74
+Nikhil Chaudhary,Australia,allrounder,Unrated,ar;spin;wrist,,,,,,Unrated,,,Unrated,0,0,1.0,1.0,4,1.32
+Tom Curran,England,allrounder,Unrated,ar;death;finisher;pace,,,,,,Unrated,,,Unrated,0,0,2.0,2.0,2,2.32
+Wiaan Mulder,South Africa,allrounder,Unrated,ar;middle;newball;pace,,,,,,Unrated,,,Unrated,11,6,2.0,2.0,2,2.32
+Will Sutherland,Australia,allrounder,Unrated,ar;finisher;pace,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,2,0.87
+Mahli Beardman,Australia,pacer,Unrated,express;pace,,,,,,Unrated,,,Unrated,0,0,2.0,2.0,2,2.32
+Shamar Joseph,West Indies,pacer,Unrated,death;express;pace,,,,,,Unrated,,-2.33,Away Only (<=0),0,30,0.75,0.75,2,0.87
+Sonny Baker,England,pacer,Unrated,express;newball;pace,,,,,,Unrated,,,Unrated,0,0,2.0,2.0,2,2.32
+Aaryavir Sehwag,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Mangesh Yadav,India,allrounder,Unrated,ar;leftarm;pace,,,,,,Unrated,,,Unrated,5,6,0.3,5.2,2,6.03
+Md Kounain Quraishi,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,54,51,0.3,0.3,4,0.4
+Andries Gous,USA,keeper,Unrated,opener;wk,,,,,,Unrated,,,Unrated,0,0,0.5,0.5,1,0.54
+Robin Minz,India,keeper,Unrated,finisher;lefty;wk,,,,,,Unrated,,,Unrated,31,0,0.3,0.3,1,0.32
+Ruchit Ahir,India,keeper,Unrated,,,,,,,Unrated,,,Unrated,56,0,0.3,0.3,1,0.32
+Rishabh Rajput,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Safvan Patel,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Amit Kumar,India,spinner,Unrated,spin,,,,,,Unrated,,,Unrated,0,26,0.3,0.3,4,0.4
+Jhathavedh Subramanyan,India,spinner,Unrated,spin;wrist,,,,,,Unrated,,,Unrated,0,24,0.3,0.3,4,0.4
+Mohit Rathee,India,,Unrated,,,,,,,Unrated,,,Unrated,2,12,0.3,0.3,0,0.3
+Rahul Bhutra,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Rohan Bhutra,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Vishal Nishad,India,spinner,Unrated,spin;wrist,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Daniel Sams,Australia,allrounder,Unrated,ar;death;finisher;leftarm;newball;pace,,,,,,Unrated,,,Unrated,0,0,1.5,1.5,2,1.74
+David Wiese,South Africa,allrounder,Unrated,ar;finisher;newball;pace,,,,,,Unrated,,,Unrated,11,18,1.5,1.5,2,1.74
+Matthew Forde,West Indies,allrounder,Unrated,ar;finisher;newball;pace,,,,,,Unrated,,,Unrated,0,0,1.25,1.25,2,1.45
+Nqobani Mokoena,South Africa,allrounder,Unrated,ar;death;newball;pace,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,2,0.87
+Roston Chase,West Indies,allrounder,Unrated,ar;finger;spin,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,4,0.99
+Adam Milne,New Zealand,pacer,Unrated,express;finisher;newball;pace,,,,,,Unrated,,,Unrated,2,21,2.0,2.0,2,2.32
+Blessing Muzarabani,Zimbabwe,pacer,Unrated,newball;pace,,,,,,Unrated,,7.26,Away Only (>0),0,44,0.75,0.75,2,0.87
+Dilshan Madushanka,Sri Lanka,pacer,Unrated,leftarm;newball;pace,,,,,,Unrated,,1.28,Away Only (>0),0,28,0.75,0.75,2,0.87
+Ottneil Baartman,South Africa,pacer,Unrated,death;pace,,,,,,Unrated,,,Unrated,0,0,1.0,1.0,2,1.16
+Aman Mokhade,India,,Unrated,,,,,,,Unrated,,,Unrated,48,1,0.3,0.3,0,0.3
+Jay Jain,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Paul Walter,England,,Unrated,ar;death;pace,,,,,,Unrated,,,Unrated,0,0,0.5,0.5,0,0.5
+Rahul Kumar,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Arjun Rajput,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,2,12,0.3,0.3,4,0.4
+Ayush Vartak,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Deepesh Devendran,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Kartik Yadav,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,26,0.3,0.3,4,0.4
+Mohit Ulva,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,19,55,0.3,0.3,4,0.4
+R S Ambrish,India,allrounder,Unrated,ar,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Varun Bisht,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,50,36,0.3,0.3,4,0.4
+Abhishek Pathak,India,keeper,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,1,0.32
+Aditya Raval,India,keeper,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,1,0.32
+Ashish Siwach,India,keeper,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,1,0.32
+Athish SR,India,keeper,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,1,0.32
+Dinesh Bana,India,keeper,Unrated,,,,,,,Unrated,,,Unrated,46,0,0.3,0.3,1,0.32
+Rituraj Sharma,India,keeper,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,1,0.32
+Tushar Raheja,India,keeper,Unrated,,,,,,,Unrated,,,Unrated,38,0,0.3,0.3,1,0.32
+Jakeem Pollard,West Indies,pacer,Unrated,pace,,,,,,Unrated,,,Unrated,0,0,0.4,0.4,2,0.46
+Navpreet Singh,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Pranav Ragavendra,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Sahil Bhaskar,India,,Unrated,,,,,,,Unrated,,,Unrated,1,52,0.3,0.3,0,0.3
+Tom Balkin,Australia,pacer,Unrated,pace,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,2,0.35
+Aniket Rahal,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Jassinder Singh,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Jikku Bright,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Jishan Adil,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Khairullah Nikmal,Afghanistan,spinner,Unrated,spin,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Mayur Patel,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Ramesh Kumar,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Tejpreet Singh,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Chris Green,Australia,allrounder,Unrated,ar;finger;finisher;spin,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,4,0.99
+Dunith Wellalage,Sri Lanka,allrounder,Unrated,ar;finisher;leftarm;spin,,,,,,Unrated,,,Unrated,0,0,1.0,1.0,4,1.32
+Eathan Bosch,South Africa,allrounder,Unrated,ar;finisher;newball;pace,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,2,0.87
+Jason Smith,South Africa,allrounder,Unrated,ar;finisher;middle,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,4,0.99
+Zak Foulkes,New Zealand,allrounder,Unrated,ar;newball;pace,,,,,,Unrated,,,Unrated,0,0,1.0,1.0,2,1.16
+Billy Stanlake,Australia,pacer,Unrated,express;pace,,,,,,Unrated,,,Unrated,0,0,1.25,1.25,2,1.45
+Lizaad Williams,South Africa,pacer,Unrated,death;newball;pace,,,,,,Unrated,,-1.53,Away Only (<=0),2,42,0.75,0.75,2,0.87
+Matthew Fisher,New Zealand,pacer,Unrated,pace,,,,,,Unrated,,,Unrated,0,0,1.0,1.0,2,1.16
+Adarsh Singh,India,,Unrated,,,,,,,Unrated,,,Unrated,45,0,0.3,0.3,0,0.3
+Parth Choudhary,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Sachin Yadav,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Yajas Sharma,India,,Unrated,,,,,,,Unrated,,,Unrated,1,42,0.3,0.3,0,0.3
+Aman Bhadoriya,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,42,0.3,0.3,4,0.4
+Ritik Tada,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,8,0,0.3,0.3,4,0.4
+Sunny Sandhu,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,28,55,0.3,0.3,4,0.4
+Anshuman Hooda,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Arbind Rai,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Atif Mushtaq,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Ishant Bhardwaj,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+JJ Basson,South Africa,pacer,Unrated,pace,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,2,0.35
+Vijay Kumar,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Blair Tickner,New Zealand,pacer,Unrated,pace,,,,,,Unrated,,,Unrated,0,0,1.0,1.0,2,1.16
+Jayden Seales,West Indies,pacer,Unrated,newball;pace,,,,,,Unrated,,,Unrated,0,0,1.5,1.5,2,1.74
+Matthew Potts,England,pacer,Unrated,death;newball;pace,,,,,,Unrated,,,Unrated,0,0,0.75,0.75,2,0.87
+Anirudh Singh,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Anmol Sharma,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Matthew de Villiers,South Africa,,Unrated,middle,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Musaif Ajaz,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Rahul Raj Namala,India,,Unrated,,,,,,,Unrated,,,Unrated,7,0,0.3,0.3,0,0.3
+Daksh Kamra,India,allrounder,Unrated,ar,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Dev Lakra,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,1,0,0.3,0.3,4,0.4
+Eden Apple Tom,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Jordan Thompson,England,allrounder,Unrated,ar;death;finisher;pace,,,,,,Unrated,,,Unrated,0,0,0.5,0.5,2,0.58
+Madhav Singh Pathania,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Divansh Rawat,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.5,0.5,0,0.5
+Ganesh Suthar,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Jitender Rana,India,,Unrated,,,,,,,Unrated,,,Unrated,1,56,0.3,0.3,0,0.3
+Manit Jasrotia,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Parush Mandal,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Dheeraj Kumar,India,,Unrated,,,,,,,Unrated,,,Unrated,1,0,0.3,0.3,0,0.3
+S Sooraj Varma,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Sumeir Zaveri,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Yash Bhatia,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Mayank Rawat,India,allrounder,Unrated,ar,,,,,,Unrated,,,Unrated,35,48,0.3,0.3,4,0.4
+Ajay Yadav,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Gideon Peters,South Africa,pacer,Unrated,pace,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,2,0.35
+Harsh Tanna,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Irfan Umair,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Sayed Irfan Aftab,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Sunil Kumar,India,,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,0,0.3
+Kartik Siddhu,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Sammar Gajjar,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,13,5,0.3,0.3,4,0.4
+Vanshaj Sharma,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Yash Dabas,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Amshi de Silva,USA,allrounder,Unrated,ar;death,,,,,,Unrated,,,Unrated,0,0,0.4,0.4,4,0.53
+Aryan Pandey,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Ashwanth Valthapa,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Harsh Tyagi,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,9,50,0.3,0.3,4,0.4
+Luckyraj Vaghela,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Mopada Ravikiran,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Yash Rathod,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,25,0,0.3,0.3,4,0.4
+Ankit Dabas,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Irfan ul-Haq,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Jitender Pal,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Jonty Sidhu,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Pavan Shankar,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Rohan Rana,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Siddhant Bansal,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4
+Sumit Sharma,India,allrounder,Unrated,,,,,,,Unrated,,,Unrated,0,0,0.3,0.3,4,0.4

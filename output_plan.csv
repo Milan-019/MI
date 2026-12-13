@@ -1,0 +1,7 @@
+slot,name,country,source,value,mi_value,ci80_lo,ci80_hi,raa_home,raa_away,split_tag,price_cr,contested_price_cr,bat_balls,bowl_balls,p_max_cr,pivot_player
+pacer,Matheesha Pathirana,Sri Lanka,IPL,2.69,3.7,-0.4,7.8,1.41,4.14,14-Game Core,18.0,20.88,0,749,16.45,"Kuldeep Sen (Rs 0.75Cr, +0.56)"
+allrounder,Vikalp Tiwari,India,SMAT,1.05,1.05,-3.42,5.52,,,Unrated,0.93,1.23,124,25,1.97,"Karan Lal (Rs 0.72Cr, +0.80)"
+Indian keeper,Mohammed Azharuddeen,India,SMAT,1.9,1.9,-3.64,7.44,,,Unrated,1.44,1.56,263,0,5.88,"Ravi Singh (Rs 0.83Cr, +0.89)"
+spinner,Shivam Shukla,India,SMAT,0.07,0.09,-5.75,5.93,,,Unrated,0.34,0.45,22,207,4.65,"Kumar Kartikeya (Rs 0.30Cr, -0.78)"
+Indian spinner,Vignesh Puthur,India,IPL+SMAT,0.57,2.1,-1.98,6.18,,2.96,Away Only (>0),0.64,0.84,0,85,14.7,"Kumar Kartikeya (Rs 0.30Cr, -0.78)"
+Indian pacer,Vidwath Kaverappa,India,IPL+SMAT,0.58,0.9,-5.53,7.33,,1.15,Away Only (>0),0.65,0.75,2,149,2.45,"Kuldeep Sen (Rs 0.75Cr, +0.56)"

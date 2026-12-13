@@ -1,0 +1,5 @@
+scenario,xi_mi_value,delta_vs_base,os_starters,wk_starter,bench_buys,note
+A: Overseas WK starts (Rickelton),38.16,0.0,"Corbin Bosch, Ryan Rickelton, Matheesha Pathirana, Mitchell Santner",Ryan Rickelton,Shivam Shukla,3 non-WK OS slots; Ryan Rickelton (+3.79) leads WK
+B: Indian WK starts (4th OS unlocked),36.74,-1.42,"Corbin Bosch, Matheesha Pathirana, Mitchell Santner, Sherfane Rutherford",Mohammed Azharuddeen,"Shivam Shukla, Vidwath Kaverappa",Unlocks 4th OS slot; Mohammed Azharuddeen (+1.90) keeps
+"C1: Contingency (Rickelton out, de Kock OS WK)",34.49,0.0,"Corbin Bosch, Matheesha Pathirana, Mitchell Santner, Quinton de Kock",Quinton de Kock,Shivam Shukla,Quinton de Kock (+0.12) keeps; 3 non-WK OS slots
+"C2: Contingency (Rickelton out, Indian WK starts)",36.74,2.25,"Corbin Bosch, Matheesha Pathirana, Mitchell Santner, Sherfane Rutherford",Mohammed Azharuddeen,"Shivam Shukla, Vidwath Kaverappa",Unlocks 4th OS slot; Mohammed Azharuddeen (+1.90) keeps

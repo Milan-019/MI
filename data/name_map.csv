@@ -1,0 +1,283 @@
+pool_name,status,cricsheet_id,cricsheet_names,candidates
+Bevon Jacobs,initial,972f217b,BJ Jacobs,1
+Daryl Mitchell,exact,eade4650,D Mitchell|DJ Mitchell|Daryl Mitchell,1
+Jake Fraser-McGurk,exact,9b6e1b3f,J Fraser-McGurk|Jake Fraser-McGurk,1
+Karun Nair,exact,944533a5,K Nair|KK Nair|Karun Nair,2
+Pathum Nissanka,exact,8ee36b18,P Nissanka|P. Nissanka|PN Silva|Pathum Nissanka,1
+Shimron Hetmyer,initials,48a1d7b7,S Hetmyer|SO Hetmyer|Shimron Hetmeyer,1
+Sineth Jayawardena,exact,e4bf3570,Sineth Jayawardena,1
+Ben Stokes,exact,e087956b,B Stokes|BA Stokes|Ben Stokes,1
+Deepak Hooda,tokens,73ad96ed,D Hooda|DJ Hooda|Deepak Jagbir Hooda,1
+Dian Forrester,exact,23393635,D Forrester|DJ Forrester|Dian Forrester,1
+Duan Jansen,exact,8dc152d1,D Jansen|Duan Jansen,2
+Nathan Smith,initials,05b1aef8,N Smith|NG Smith,2
+Rachin Ravindra,exact,ba5e1069,R Ravindra|Rachin Ravindra,1
+Shamar Springer,initials,4175d211,S Springer|SK Springer,1
+Wanindu Hasaranga,exact,a97c8ec2,PWH de Silva|W Hasaranga|Wanindu Hasaranga,1
+Connor Esterhuizen,exact,ef9acbcc,C Esterhuizen|CB Esterhuizen|Connor Esterhuizen,1
+Kusal Mendis,exact,5d1e7582,BKG Mendis|Kusal Mendis,1
+Rahul Tripathi,initials,77255a9e,R A Tripathi|R Tripathi|RA Tripathi,1
+Shai Hope,exact,1fc6ef83,S Hope|SD Hope|Shai Hope,1
+Akash Deep,exact,0a67aec0,Akash Deep,1
+Anrich Nortje,exact,acdc62f5,A Nortje|Anrich Nortje|Nortje,1
+Avesh Khan,exact,eef2536f,A Khan|Aavesh Khan|Avesh Khan,22
+Deepak Chahar,initials,23eeb873,Chahar|D Chahar|D L Chahar|DL Chahar,1
+Jaydev Unadkat,exact,1e66c162,J Unadkat|JD Unadkat|Jaydev Unadkat,1
+Matheesha Pathirana,initials,64839cb3,M Pathirana,1
+Trent Boult,exact,a818c1be,Boult|T Boult|TA Boult|Trent Boult,1
+Tushar Deshpande,tokens,46a9bea1,Deshpande|T Deshpande|TU Deshpande|Tushar U Deshpande,1
+Allah Mohammad Ghazanfar,initials,9ca68676,AM Ghazanfar,1
+Arab Gul,exact,aed2b202,Arab Gul,1
+Maheesh Theekshana,initials,f24c6701,M Theekshana,1
+Mujeeb Ur Rahman,exact,7d92277a,M Ur Rahman|Mujeeb Ur Rahman|Mujeeb Zadran,3
+Himmat Singh,exact,ebcfef83,Himmat Singh,10
+Mahipal Lomror,initials,da934ee8,M K Lomror|M Lomror|MK Lomror,1
+Nitish Rana,exact,fb2d1dda,N Rana|Nitish Rana,3
+Pukhraj Mann,exact,4a9a8c3d,Pukhraj Mann,1
+Sahil Parakh,initial,926c7443,SU Parakh,1
+Shahrukh Khan,exact,7dcb9bc9,M Shahrukh Khan|S Khan|Shahrukh Khan,17
+Uday Saharan,initial,09919b95,UP Saharan,1
+Yash Dhull,initial,dd7e9b3b,YV Dhull,1
+Khilan Patel,exact,de85a35e,Khilan Patel,2
+Krish Bhagat,exact,e48a4814,Krish Bhagat,1
+M Hemanth Reddy,exact,82eb91c3,M Hemanth Reddy,3
+Manvanth Kumar,tokens,73aee6dd,L Manvanth Kumar,7
+Nehal Wadhera,initials,d1a60072,N Wadhera,1
+Prashant Veer,initial,e148e6bd,PR Veer,1
+Sukhdeep Singh Bajwa,initials,889e817b,SS Bajwa,1
+Vikalp Tiwari,exact,16e94e65,Vikalp Tiwari,1
+Abishek Porel,exact,ad3b6e95,Abishek Porel,1
+Bipin Saurabh,exact,4cb5e3d1,Bipin Saurabh,1
+Mohammed Azharuddeen,exact,4ae89f36,Mohammed Azharuddeen,1
+Ravi Singh,exact,548516a6,Ravi Singh,10
+SDNV Prasad,exact,5b7c8d40,SDNV Prasad,1
+Siddharth Joon,none,,,0
+Tejasvi Dahiya,initials,f12fe2a1,T Dahiya,1
+Yash Dalal,initial,0dc5fa25,Yashvardhan Dalal,1
+Abhilash Shetty,exact,6b3fb8f8,Abhilash Shetty,3
+Mohammed Izhar,exact,6a0fd443,Mohammed Izhar,1
+Money Grewal,none,,,0
+Naman Tiwari,initial,97f44626,NK Tiwari,1
+Onkar Tarmale,none,,,0
+Pratyush Kumar,exact,87657dc6,Pratyush Kumar,8
+Raj Limbani,initials,04d1cdd2,R Limbani,1
+Satyanarayana Raju,none,,,0
+Badal Rawat,exact,5b437ef5,Badal Rawat,1
+Bailapudi Yeswanth,initials,13343b2e,B Yeswanth,1
+Gurdeep Singh Sodhi,none,,,0
+Kartik Chadha,initials,a0b59259,K Chadha,1
+Kumar Kartikeya,initials,f6d8a7ab,K Kartikeya|Kumar Kartikeya Singh,1
+Mayank Markande,exact,a9fd84fb,M Markande|Mayank Markande,1
+Satvik Deswal,none,,,0
+Shivam Shukla,exact,4de4c0e9,Shivam Shukla,2
+Dan Lawrence,exact,4b685e2d,D Lawrence|DW Lawrence|Dan Lawrence|Lawrence,1
+James Coles,initial,9c643d7b,JM Coles,1
+Keemo Paul,exact,75224f22,K Paul|KMA Paul|Keemo Paul|Paul,1
+Michael Bracewell,initial,e38bce7a,MG Bracewell,1
+Nikhil Chaudhary,exact,1f84183a,Nikhil Chaudhary,1
+Tom Curran,exact,e86754b2,T Curran|TK Curran|Tom Curran,1
+Wiaan Mulder,exact,c96f6ac5,Mulder|P Mulder|PWA Mulder|W Mulder|Wiaan Mulder,1
+Will Sutherland,exact,bc2d4f2e,W Sutherland|WJ Sutherland|Will Sutherland,1
+Kuldeep Sen,exact,2e78f685,KR Sen|Kuldeep Sen,1
+Mahli Beardman,initials,b5a12740,M Beardman,1
+Riley Meredith,exact,64775749,Meredith|R Meredith|RP Meredith|Riley Meredith,1
+Shamar Joseph,initials,97290faf,S Joseph,2
+Shivam Mavi,exact,c38d3503,S Mavi|SP Mavi|Shivam Mavi,1
+Sonny Baker,initials,78c12883,S Baker,1
+Spencer Johnson,initial,83c3e8e3,SH Johnson,1
+Umran Malik,exact,81c08fa3,Umran Malik,1
+Aaryavir Sehwag,none,,,0
+Abhinav Manohar,exact,0890552f,A Manohar|Abhinav Manohar,1
+Ashwin Hebbar,exact,b11d8647,Ashwin Hebbar,1
+Atharva Taide,exact,1ac746c8,Atharva Taide,1
+Balasubramaniam Sachin,initials,248dec76,B Sachin,1
+Kodimela Himateja,initial,7bdcc4d2,KM Himateja,1
+Shikhar Mohan,initial,fbfa9af0,SS Mohan,2
+Vihaan Malhotra,initial,ab302ce2,VM Malhotra,1
+Emanjot Singh Chahal,exact,1a4900b4,Emanjot Singh Chahal,1
+Karan Lal,exact,72147266,Karan Lal,1
+Mangesh Yadav,exact,721906a8,Mangesh Yadav,2
+Md Kounain Quraishi,exact,26d4bd85,Md Kounain Quraishi,1
+Nachiket Bhute,exact,5f06c5a8,Bhute|NN Bhute|Nachiket Bhute,1
+Samant Jakhar,initial,ec181c76,SD Jakhar,1
+Sanvir Singh,exact,b0f2baf4,Sanvir Singh,12
+Yudhvir Singh,exact,4885bbe6,Yudhvir Singh,5
+Andries Gous,initial,d1305df0,AGS Gous,1
+Aryan Juyal,exact,5f2732f7,Aryan Juyal,1
+Harvansh Pangalia,initial,75a16532,HS Pangalia,1
+Harvik Desai,initials,9c86350f,H Desai,2
+Kunal Chandela,exact,d38c03d4,Kunal Chandela,1
+Kunal Singh Rathore,initials,e3851766,KS Rathore,1
+Robin Minz,initials,bafd0398,R Minz,1
+Ruchit Ahir,initials,a24c3894,R Ahir,3
+Chetan Sakariya,exact,2cdce1be,C Sakariya|Chetan Sakariya,1
+Harsh Raj,exact,18582dcd,Harsh Raj,1
+Ishant Sharma,exact,5bb1a1c4,I Sharma|Ishant Sharma,1
+M Nidheesh,initial,96513a65,MD Nidheesh|Nidheesh M D,1
+Rishabh Rajput,none,,,0
+Safvan Patel,exact,90839a03,Safvan Patel,14
+Simarjeet Singh,exact,30df8c66,Simarjeet Singh,12
+Vivek Shelar,exact,386a79ff,Vivek Shelar,1
+Amit Kumar,exact,d0487eb9,Amit Kumar|Amit Kumar (2),12
+Jhathavedh Subramanyan,initials,eb19d010,J Subramanyan,1
+Karthik B Nair,exact,3dc70ddd,Karthik B Nair,2
+Mohit Rathee,exact,9a5f2863,Mohit Rathee,1
+Rahul Bhutra,none,,,0
+Rohan Bhutra,none,,,0
+Vignesh Puthur,initials,1e030637,V Puthur,1
+Vishal Nishad,none,,,0
+Daniel Sams,exact,caf69bf7,D Sams|DR Sams|Daniel Sams,1
+David Wiese,exact,aa8d28ae,D Wiese|David Wiese,1
+Matthew Forde,initial,83d17bbc,MW Forde,1
+Mohammad Nabi,exact,62af8546,M Nabi|Mohammad Nabi,1
+Nqobani Mokoena,exact,201facae,N Mokoena|Nqobani Mokoena,1
+Roston Chase,exact,3feda4fa,Chase|R Chase|RL Chase|Roston Chase,1
+Adam Milne,exact,350bb1b1,A Milne|AF Milne|Adam Milne|Milne,1
+Blessing Muzarabani,exact,449f4e3c,B Muzarabani|Blessing Muzarabani|Muzarabani,1
+Dilshan Madushanka,initials,de7d833e,D Madushanka,1
+Fazalhaq Farooqi,exact,e9c7f0d0,FH Farooqi|Fazalhaq Farooqi,1
+Gerald Coetzee,exact,3204c99f,G Coetzee|GW Coetzee|Gerald Coetzee,1
+Ottneil Baartman,initial,6b9eb501,OEG Baartman|Ottniel Baartman,1
+Umesh Yadav,exact,cc1e8c68,U Yadav|UT Yadav|Umesh Yadav,2
+Will O'Rourke,initials,cb9b8664,W O'Rourke|WP O'Rourke,1
+Ajay Mandal,exact,31ee319e,Ajay Mandal,1
+Aman Mokhade,initial,e2f3201a,AR Mokhade,1
+Ankit Kumar,exact,9765545f,Ankit Kumar,12
+Anmolpreet Singh,exact,1399b39c,A Singh|Anmolpreet Singh,12
+Jay Jain,none,,,0
+Manan Vohra,exact,c03e2850,M Vohra|Manan Vohra,1
+Paul Walter,initials,57590dbb,P Walter|PI Walter|Walter,1
+Rahul Kumar,override_not_found,,,1
+Arjun Rajput,exact,ba87f6ab,Arjun Rajput,2
+Ayush Vartak,none,,,0
+Deepesh Devendran,none,,,0
+Kartik Yadav,exact,3f906330,Kartik Yadav,4
+Mohit Ulva,initial,f301c88c,MM Ulva,1
+R S Ambrish,none,,,0
+Tripuresh Singh,exact,3c29632a,Tripuresh Singh,5
+Varun Bisht,initials,c489ef5c,V Bisht,1
+Abhishek Pathak,none,,,0
+Aditya Raval,none,,,0
+Ashish Siwach,none,,,0
+Athish SR,none,,,0
+Dinesh Bana,initial,224fe44d,DB Bana,1
+Hardik Tamore,exact,3082eac3,Hardik Jitendra Tamore|Hardik Tamore,1
+Rituraj Sharma,override_not_found,,,1
+Tushar Raheja,exact,cd649e47,Tushar Raheja,1
+Jakeem Pollard,initial,038b810c,JJ Pollard,1
+KM Asif,exact,798cc28e,Asif K M|KM Asif,1
+Kuldip Yadav,override,030f3089,K Yadav,1
+Navpreet Singh,override_not_found,,,1
+Pranav Ragavendra,none,,,0
+Sahil Bhaskar,initial,2098d644,SR Bhaskar,1
+Sayan Ghosh,exact,d4b8ea98,Sayan Ghosh,2
+Tom Balkin,initial,61c4f340,Thomas Balkin,1
+Aniket Rahal,none,,,0
+Jassinder Singh,override_not_found,,,1
+Jikku Bright,none,,,0
+Jishan Adil,none,,,0
+Khairullah Nikmal,none,,,0
+Mayur Patel,override_not_found,,,1
+Ramesh Kumar,override_not_found,,,1
+Tejpreet Singh,override_not_found,,,1
+Chris Green,exact,19b9f399,C Green|CJ Green|Chris Green,2
+Dunith Wellalage,initial,736123bb,DN Wellalage,1
+Eathan Bosch,exact,28d6c44d,E Bosch|Eathan Bosch,1
+Jason Smith,exact,91cd48e0,J Smith|JF Smith|Jason Smith,3
+Zak Foulkes,initial,30f92334,ZG Foulkes|ZGF Foulkes,1
+Billy Stanlake,exact,6834d1f2,B Stanlake|Billy Stanlake,1
+Dushmantha Chameera,exact,327b58d3,D Chameera|Dushmantha Chameera|PVD Chameera,1
+Kwena Maphaka,exact,107c26fb,KT Maphaka|Kwena Maphaka,1
+Lizaad Williams,initial,a1d95bd8,LB Williams,1
+Matthew Fisher,override,7068c81e,Fisher|MJ Fisher,1
+Aarya Desai,exact,8053c798,Aarya Desai,4
+Adarsh Singh,exact,fe04825d,Adarsh Singh,12
+Danish Malewar,initial,9e6032fa,DV Malewar,1
+Parth Choudhary,none,,,0
+Rohan Kunnummal,exact,a6004ded,Rohan Kunnummal|Rohan S Kunnummal,1
+Sachin Yadav,override_not_found,,,1
+Salman Nizar,exact,47ff3985,Salman Nizar,1
+Yajas Sharma,none,,,0
+Aman Bhadoriya,none,,,0
+Arjun Azad,exact,05f904a0,Arjun Azad,1
+Aryaman Singh,exact,29d8f4f5,Aryaman Singh,12
+Maxwell Swaminathan,initials,1a310194,M Swaminathan,1
+Pugazhendi Akash,initials,37185bd8,P Akash,1
+Ritik Tada,exact,21b7d47e,Ritik Tada,1
+Sunny Sandhu,exact,59de09fb,Sunny Sandhu,1
+Yash Kadam,initial,9caa1cad,YD Kadam,1
+Anshuman Hooda,none,,,0
+Arbind Rai,override_not_found,,,1
+Atif Mushtaq,override_not_found,,,1
+Ishant Bhardwaj,none,,,0
+JJ Basson,none,,,0
+Rakshan Readdi,exact,adee5bbd,Ctl Rakshann|Rakshan Readdi,1
+Vidwath Kaverappa,initials,d4d929b0,V Kaverappa,1
+Vijay Kumar,override_not_found,,,1
+Blair Tickner,initials,48ad3373,B Tickner|BM Tickner|Tickner,1
+Jayden Seales,exact,ded9ff1e,JNT Seales|Jayden Seales|Seales,1
+Matthew Potts,initials,894b2d25,M Potts|MJ Potts|Potts,1
+Reece Topley,initials,8db7f47f,R Topley|RJW Topley|Topley,1
+Richard Gleeson,exact,402f8494,RJ Gleeson|Richard Gleeson,1
+Anirudh Singh,override_not_found,,,1
+Anmol Sharma,override_not_found,,,1
+Matthew de Villiers,initial,e9aaf862,M De Villiers,1
+Musaif Ajaz,none,,,0
+Rahul Raj Namala,initials,34aee48b,RR Namala,1
+Atharva Ankolekar,exact,d6cd318e,Atharva Ankolekar|Atharva Vinod Ankolekar,1
+Daksh Kamra,none,,,0
+Dev Lakra,exact,e41832f1,Dev Lakra,1
+Eden Apple Tom,none,,,0
+Jordan Thompson,initials,1d2f290a,J Thompson|JA Thompson,1
+Madhav Singh Pathania,none,,,0
+Sairaj Patil,exact,79b35258,Sairaj B Patil|Sairaj Patil,1
+Swapnil Singh,exact,983f2f61,S Singh|Swapnil K Singh|Swapnil Singh,12
+Divansh Rawat,initials,cda3625c,D Rawat,1
+Ganesh Suthar,none,,,0
+Jitender Rana,exact,773340d5,Jitender Rana,1
+Lalit Yadav,exact,e0c30d35,LM Yadav|Lalit Yadav,2
+Manit Jasrotia,none,,,0
+Parush Mandal,none,,,0
+Dheeraj Kumar,tokens,ca81c65c,M Dheeraj Kumar,1
+S Sooraj Varma,none,,,0
+Shubham Khajuria,exact,d8a90827,Shubham Khajuria,1
+Sumeir Zaveri,none,,,0
+Yash Bhatia,none,,,0
+Aman Khan,exact,378daa89,Aman Hakim Khan|Aman Khan,22
+Atit Sheth,initials,4312e8f9,A Sheth,1
+Chiragvir Dhindsa,initial,48b74711,CS Dhindsa,1
+Hrithik Shokeen,initial,0c9652b0,HR Shokeen,1
+Mayank Rawat,exact,2b801189,Mayank Rawat,1
+Praveen Dubey,initials,ed5a5510,P Dubey|Pravin Dubey,1
+Tanush Kotian,exact,5724e517,Tanush Kotian,1
+Yuvraj Chaudhary,exact,1730e08e,Yuvraj Chaudhary|Yuvraj Choudhary,1
+Ajay Yadav,override_not_found,,,1
+Gideon Peters,initial,360f4e4b,GG Peters,1
+Harsh Tanna,none,,,0
+Irfan Umair,none,,,0
+Sayed Irfan Aftab,none,,,0
+Sunil Kumar,override_not_found,,,1
+Divyansh Joshi,initials,989006c5,D Joshi,1
+Kartik Siddhu,none,,,0
+R Rajkumar,exact,bf944ed9,R Rajkumar,2
+Rajandeep Singh,exact,9813ef6c,Rajandeep Singh,10
+Sammar Gajjar,exact,ba19f1be,S Gajjar|Sammar Gajjar,1
+Shubhang Hegde,initials,4fc7fc34,S Hegde,1
+Vanshaj Sharma,override_not_found,,,1
+Yash Dabas,none,,,0
+Amshi de Silva,exact,dbe38f35,Amshi de Silva,1
+Aryan Pandey,override_not_found,,,1
+Ashwanth Valthapa,initials,ba7b21fd,A Valthapa,1
+Harsh Tyagi,exact,4a15018a,Harsh Tyagi,1
+Luckyraj Vaghela,none,,,0
+Mopada Ravikiran,none,,,0
+Rohit Kumar,exact,999a84f9,Rohit Kumar|Rohit Kumar (2),4
+Yash Rathod,exact,5e941faa,Y V Rathod|YV Rathod|Yash Rathod,1
+Ankit Dabas,none,,,0
+Irfan ul-Haq,none,,,0
+Jitender Pal,none,,,0
+Jonty Sidhu,none,,,0
+Pavan Shankar,none,,,0
+Rohan Rana,none,,,0
+Siddhant Bansal,none,,,0
+Sumit Sharma,override_not_found,,,1
