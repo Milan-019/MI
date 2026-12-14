@@ -1,7 +1,6 @@
 """Publication-ready matplotlib visuals for the MI auction model outputs."""
 import os
 import numpy as np
-import pandas as pd
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -141,15 +140,11 @@ def plot_uncertainty_and_splits(pool, out_path):
     """Slide 4: Empirical-Bayes 80% Credible Intervals + Home (Wankhede) vs Away Split."""
     fig, axes = plt.subplots(1, 2, figsize=(14, 5.6), dpi=180)
 
-    # Left panel: top 14 pool players by mi_value with 80% CI
     ax = axes[0]
     _style(ax)
     top = pool[pool.mi_value.notna() & pool.role.notna()].sort_values("mi_value", ascending=False).head(14).iloc[::-1]
     y = np.arange(len(top))
     color_map = {"High-Floor Core": TEAL, "High-Ceiling Sleeper": GOLD, "Positive / Moderate Var": NAVY, "Low-Floor / Negative": CORAL}
-    colors = [color_map.get(t, SLATE) for t in top["risk_tier"]]
-    xerr_lo = (top["mi_value"] - top["ci80_lo"]).clip(lower=0)
-    xerr_hi = (top["ci80_hi"] - top["mi_value"]).clip(lower=0)
     ax.axvline(0, color=SLATE, linestyle="--", linewidth=1)
     for i, r in enumerate(top.itertuples()):
         c = color_map.get(r.risk_tier, SLATE)
@@ -162,14 +157,13 @@ def plot_uncertainty_and_splits(pool, out_path):
     if handles:
         ax.legend(handles=handles, frameon=False, fontsize=8, loc="lower right")
 
-    # Right panel: Home vs Away split scatter for players with both splits rated
     ax = axes[1]
     _style(ax)
     both = pool[pool.raa_home.notna() & pool.raa_away.notna() & pool.role.notna()].copy()
     ax.axhline(0, color=SLATE, linestyle="--", linewidth=1)
     ax.axvline(0, color=SLATE, linestyle="--", linewidth=1)
     if len(both) > 0:
-        for tag, col in [("14-Game Core", TEAL), ("Wankhede Specialist", NAVY), ("Away/Grip Specialist", GOLD), ("Depth/Negative", CORAL)]:
+        for tag, col in [("14-Game Core", TEAL), ("Home Specialist", NAVY), ("Away/Grip Specialist", GOLD), ("Depth/Negative", CORAL)]:
             sub = both[both.split_tag == tag]
             if len(sub) > 0:
                 ax.scatter(sub["raa_away"], sub["raa_home"], s=55, color=col, alpha=0.88, label=tag, edgecolors="white", linewidth=0.6)
@@ -192,7 +186,7 @@ def plot_uncertainty_and_splits(pool, out_path):
     plt.close(fig)
 
 
-def generate_all(gaps, weights, xi_df, plan, pool, out_dir="charts"):
+def generate_all(gaps, weights, xi_df, plan, pool, out_dir="output/charts"):
     os.makedirs(out_dir, exist_ok=True)
     plot_phase_gaps(gaps, weights, os.path.join(out_dir, "slide1_phase_gaps.png"))
     plot_wk_unlock(xi_df, os.path.join(out_dir, "slide2_wk_unlock.png"))

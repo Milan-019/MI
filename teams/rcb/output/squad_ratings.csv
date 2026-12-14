@@ -1,0 +1,21 @@
+player,name,country,role,salary_cr,skills,spin_style,pace_style,source,value,rcb_value,sd,bat_balls,bowl_balls,powerplay_bowl,middle_bowl,mid_wkt_bowl,death_bowl
+Virat Kohli,Virat Kohli,India,batter,21.0,opener,,,IPL,5.53,5.53,1.81,1797,0,,,,
+Rajat Patidar,Rajat Patidar,India,batter,11.0,middle;captain,,,IPL+SMAT,3.85,3.85,1.48,1054,0,,,,
+Josh Hazlewood,Josh Hazlewood,OS,bowler,12.5,pace;newball,,newball,IPL,2.92,3.44,2.41,4,649,1.7,1.91,0.61,0.47
+Tim David,Tim David,OS,batter,3.0,finisher,,,IPL,3.25,3.25,1.14,561,6,,,,
+Phil Salt,Phil Salt,OS,keeper,11.5,opener;wk,,,IPL,2.86,2.86,1.65,721,0,,,,
+Bhuvneshwar Kumar,Bhuvneshwar Kumar,India,bowler,10.75,pace;newball,,newball,IPL+SMAT,2.84,2.67,2.04,168,1643,4.26,-1.7,-0.39,0.66
+Venkatesh Iyer,Venkatesh Iyer,India,allrounder,7.0,top;lefty,,,IPL+SMAT,1.7,1.7,2.95,842,103,-0.09,-1.26,0.0,-0.0
+Krunal Pandya,Krunal Pandya,India,allrounder,5.75,spin;leftarm;lefty,leftarm,,IPL+SMAT,1.12,1.32,2.23,864,1500,-0.38,1.92,0.14,-0.35
+Rasikh Salam,Rasikh Salam,India,bowler,6.0,pace;death,,death,IPL+SMAT,0.88,1.17,2.98,138,785,0.66,-0.57,0.33,2.37
+Nuwan Thushara,Nuwan Thushara,OS,bowler,1.6,pace;death,,death,IPL,1.26,0.97,3.74,0,198,1.77,,,0.13
+Vicky Ostwal,Vicky Ostwal,India,bowler,0.3,spin;leftarm,leftarm,,SMAT,0.64,0.83,4.27,44,147,0.03,0.79,0.17,
+Jacob Duffy,Jacob Duffy,OS,bowler,2.0,pace,,pace,IPL,0.35,0.59,3.75,0,156,0.25,2.14,0.28,
+Devdutt Padikkal,Devdutt Padikkal,India,batter,2.0,top;lefty,,,IPL+SMAT,0.47,0.47,1.45,729,0,,,,
+Kanishk Chouhan,Kanishk Chouhan,India,allrounder,0.3,spin,spin_other,,SMAT,0.2,0.22,4.26,22,91,0.18,0.07,0.02,
+Yash Dayal,Yash Dayal,India,bowler,5.0,pace;leftarm,,leftarm_pace,IPL+SMAT,-0.0,-0.11,1.97,8,965,-0.75,0.61,-0.12,0.14
+Jitesh Sharma,Jitesh Sharma,India,keeper,11.0,finisher;wk,,,IPL+SMAT,-0.79,-0.79,1.16,807,0,,,,
+Suyash Sharma,Suyash Sharma,India,bowler,2.6,spin;wrist,wrist,,IPL+SMAT,-0.84,-2.36,2.0,9,1209,0.66,-2.12,-0.94,0.86
+Abhinandan Singh,Abhinandan Singh,India,bowler,0.3,pace,,pace,IPL+SMAT,-2.44,-2.45,3.54,0,79,-4.74,0.34,-0.01,
+Romario Shepherd,Romario Shepherd,OS,allrounder,1.5,finisher;pace,,,IPL,-3.03,-3.33,2.03,112,324,,-4.14,-0.36,-2.4
+Jordan Cox,Jordan Cox,OS,keeper,0.75,middle;wk,,,Unrated,,,,0,0,,,,

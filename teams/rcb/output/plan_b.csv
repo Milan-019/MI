@@ -1,0 +1,2 @@
+slot,name,country,style,source,rcb_value,incumbent,incumbent_val,slot_weight,marginal_upgrade,eff_price_cr,upgrade_per_cr,ci80_lo,ci80_hi,mid_bowl,mid_wkt_bowl,bat_balls,bowl_balls,p_max_cr,pivot_player,sample_flag
+middle_spinner,Shivam Shukla,India,wrist,SMAT,-0.05,Suyash Sharma,-2.36,1.0,0.94,0.34,2.78,-4.6,4.5,,-0.13,22,207,1.02,"Kumar Kartikeya (Rs 0.30Cr, +0.65)",SMAT-only (229b)

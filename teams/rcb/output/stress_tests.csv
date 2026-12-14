@@ -1,0 +1,5 @@
+scenario,comparable_to_plan_a,slots_filled,total_upgrade,total_spend_cr,os_pick,picks
+Baseline (Plan A),Yes,1/5,3.18,0.61,,"middle_spinner: Vignesh Puthur (Rs 0.61Cr, +3.18)"
+Stress 1: Prices +30%,Yes,1/5,3.18,0.79,,"middle_spinner: Vignesh Puthur (Rs 0.79Cr, +3.18)"
+Stress 2: Plan A Lost (Plan B),Yes,1/5,0.94,0.34,,"middle_spinner: Shivam Shukla (Rs 0.34Cr, +0.94)"
+Stress 3: Hazlewood Unavailable,No,1/5,3.18,0.61,,"middle_spinner: Vignesh Puthur (Rs 0.61Cr, +3.18)"
